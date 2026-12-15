@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "ExampleTech Industrial Co., Ltd.",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://example.com/assets/logo.png"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "sales@example.com",
+        "availableLanguage": ["en", "zh-CN"]
+      },
+      "sameAs": [
+        "https://github.com/exampletech",
+        "https://www.linkedin.com/company/exampletech"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "ExampleTech Industrial",
+      "publisher": { "@id": "https://example.com/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/product/ind-sw-08gp/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Industrial PoE Switches", "item": "https://example.com/product-category/managed-poe-switches/" },
+        { "@type": "ListItem", "position": 3, "name": "IND-SW-08GP 8-Port Managed PoE+ Switch", "item": "https://example.com/product/ind-sw-08gp/" }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.com/product/ind-sw-08gp/#product",
+      "name": "IND-SW-08GP 8-Port Industrial Managed PoE+ Switch",
+      "sku": "IND-SW-08GP",
+      "mpn": "IND-SW-08GP-2SFP",
+      "description": "DIN-rail Layer 2+ managed industrial Ethernet switch with 8x Gigabit PoE+ ports (IEEE 802.3af/at) and 2x 1G/2.5G SFP uplinks, IP40 aluminum enclosure, -40°C to 75°C wide temperature.",
+      "brand": { "@id": "https://example.com/#organization" },
+      "manufacturer": { "@id": "https://example.com/#organization" },
+      "additionalProperty": [
+        { "@type": "PropertyValue", "name": "PoE Standard", "value": "IEEE 802.3af/at, up to 30W per port, 240W total budget" },
+        { "@type": "PropertyValue", "name": "Operating Temperature", "value": "-40°C to +75°C" },
+        { "@type": "PropertyValue", "name": "Ingress Protection", "value": "IP40 fanless aluminum housing" },
+        { "@type": "PropertyValue", "name": "Compliance", "value": "CE, FCC Part 15 Class A, RoHS" }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/product/ind-sw-08gp/",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/product/ind-sw-08gp/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity (MOQ) and sample lead time for IND-SW-08GP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sample orders start from 1 unit with dispatch in 3-5 working days. OEM enclosure silkscreen and firmware branding are available for batch orders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which compliance certifications are available for export to the EU and North America?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IND-SW-08GP carries CE, FCC Part 15 Class A, and RoHS test reports, available upon RFQ."
+          }
+        }
+      ]
+    }
+  ]
+}
