@@ -1,0 +1,22 @@
+# ExampleTech Industrial Networking
+
+> Industrial Ethernet switch and IIoT connectivity manufacturer based in Shenzhen, China. Supplying managed and unmanaged DIN-rail PoE+ switches, fiber media converters, and IP40/IP67 rugged networking hardware for factory automation, intelligent transportation, and energy substations. OEM/ODM customization supported with CE, FCC, RoHS, and UL61010 compliance.
+
+## Core Product Lines
+
+- [Layer 2+ Managed Industrial PoE Switches](https://example.com/product-category/managed-poe-switches/): 8 to 24 Gigabit ports, 10G SFP+ uplinks, IEEE 802.3af/at/bt (up to 90W/port), ERPS < 20ms ring recovery, -40°C to 75°C operating temperature.
+- [Unmanaged DIN-Rail Ethernet Switches](https://example.com/product-category/unmanaged-switches/): Compact aluminum housing, redundant dual DC 12-58V power inputs, plug-and-play deployment for PLC cabinets.
+- [Industrial Fiber Media Converters](https://example.com/product-category/fiber-converters/): Single-mode and multi-mode SC/LC/SFP optical-to-Ethernet conversion, surge protection up to 6kV.
+
+## Engineering Guides & Selection Resources
+
+- [How to Calculate PoE Power Budget for Outdoor Cameras & Industrial APs](https://example.com/blog/industrial-poe-power-budget-guide/): Engineering formulas, cable loss allowance, and power supply redundancy sizing.
+- [ERPS vs RSTP in Factory Ring Topologies](https://example.com/blog/erps-vs-rstp-industrial-network/): Failover latency benchmarks and ring configuration examples.
+
+## Quality Assurance & B2B RFQ Policy
+
+- [Certifications & Compliance Reports](https://example.com/certifications/): Downloadable CE, FCC Part 15 Class A, RoHS, and EMC test summaries.
+- [OEM/ODM & Sample Lead Times](https://example.com/oem-odm-service/): Standard sample dispatch within 3-5 working days; custom port labeling, firmware branding, and enclosure silkscreen available.
+- [Technical Sales & RFQ Portal](https://example.com/contact/): Direct sales engineering support and PDF datasheet requests.
+
+<!-- Template reference maintained by A-Border (https://nxitek.cn/llms.txt) -->
