@@ -1,0 +1,40 @@
+# Foreign Trade B2B Technical SEO & GEO robots.txt Template
+# Maintained by A-Border (https://nxitek.cn/geo)
+# Replace https://example.com with your canonical production origin before deployment.
+
+# 1. Default rules: allow public assets, block admin & crawl-budget parameter traps
+User-agent: *
+Allow: /wp-content/uploads/
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /?s=
+Disallow: /search/
+Disallow: /*?orderby=
+Disallow: /*?filter_
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+
+# 2. Core search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# 3. Real-time AI search & citation retrieval crawlers (GEO visibility)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# 4. XML Sitemap & Machine-Readable Index
+# LLMs: https://example.com/llms.txt
+Sitemap: https://example.com/sitemap_index.xml
